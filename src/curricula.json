@@ -1,0 +1,83 @@
+[
+ {
+  "key": "p3-gov",
+  "grade": "p3",
+  "school": "gov",
+  "level": "",
+  "dir": "p3",
+  "en": "Prep 3 · Government",
+  "ar": "ثالثة إعدادي · حكومي"
+ },
+ {
+  "key": "p3-lang",
+  "grade": "p3",
+  "school": "lang",
+  "level": "std",
+  "dir": "p3",
+  "en": "Prep 3 · Language schools",
+  "ar": "ثالثة إعدادي · لغات (عادي)"
+ },
+ {
+  "key": "p3-lang-adv",
+  "grade": "p3",
+  "school": "lang",
+  "level": "adv",
+  "dir": "p3",
+  "en": "Prep 3 · Language schools · Advanced",
+  "ar": "ثالثة إعدادي · لغات (مستوى رفيع)"
+ },
+ {
+  "key": "b1-gov",
+  "grade": "b1",
+  "school": "gov",
+  "level": "",
+  "dir": "b1",
+  "en": "1st Bac · Government",
+  "ar": "أولى بكالوريا · حكومي"
+ },
+ {
+  "key": "b1-lang",
+  "grade": "b1",
+  "school": "lang",
+  "level": "std",
+  "dir": "b1",
+  "en": "1st Bac · Language schools",
+  "ar": "أولى بكالوريا · لغات (عادي)"
+ },
+ {
+  "key": "b1-lang-adv",
+  "grade": "b1",
+  "school": "lang",
+  "level": "adv",
+  "dir": "b1",
+  "en": "1st Bac · Language schools · Advanced",
+  "ar": "أولى بكالوريا · لغات (مستوى رفيع)"
+ },
+ {
+  "key": "b2-gov",
+  "grade": "b2",
+  "school": "gov",
+  "level": "",
+  "dir": "b2",
+  "en": "2nd Bac · Government",
+  "ar": "تانية بكالوريا · حكومي"
+ },
+ {
+  "key": "b2-lang",
+  "grade": "b2",
+  "school": "lang",
+  "level": "std",
+  "dir": "b2",
+  "en": "2nd Bac · Language schools",
+  "ar": "تانية بكالوريا · لغات (عادي)"
+ },
+ {
+  "key": "b2-lang-adv",
+  "grade": "b2",
+  "school": "lang",
+  "level": "adv",
+  "dir": "b2",
+  "en": "2nd Bac · Language schools · Advanced",
+  "ar": "تانية بكالوريا · لغات (مستوى رفيع)"
+ }
+]
